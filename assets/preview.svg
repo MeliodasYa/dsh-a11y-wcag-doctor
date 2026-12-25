@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340">
+  <rect width="880" height="340" rx="22" fill="#F5F5F7"/>
+  <rect x="20" y="20" width="840" height="54" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <rect x="36" y="33" width="28" height="28" rx="8" fill="#2563eb"/>
+  <path d="M12 5L12 6M5 9L19 9M12 9L12 14M12 14L8 20M12 14L16 20" transform="translate(38 35) scale(1)" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="76" y="46" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#1D1D1F">A11y / WCAG Doctor</text>
+  <text x="76" y="62" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Missing img alt · &lt;div onClick&gt; · outline:none · Missing html lang · user-scalable=no</text>
+  <rect x="716" y="34" width="128" height="26" rx="13" fill="#0071E3"/>
+  <text x="780" y="51" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Audit A11y / WCAG</text>
+  <rect x="20" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="36" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Files</text>
+  <text x="36" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#1D1D1F" font-variant-numeric="tabular-nums">34</text>
+  <rect x="234" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="250" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">A11y Flaws</text>
+  <text x="250" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#D70015" font-variant-numeric="tabular-nums">5</text>
+  <rect x="448" y="88" width="200" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="464" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Focus</text>
+  <text x="464" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#0071E3" font-variant-numeric="tabular-nums">:focus-visible</text>
+  <rect x="662" y="88" width="198" height="74" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="678" y="111" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" fill="#6E6E73">Standard</text>
+  <text x="678" y="143" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" fill="#248A3D" font-variant-numeric="tabular-nums">WCAG 2.2 AA</text>
+  <rect x="20" y="176" width="840" height="144" rx="14" fill="#FFFFFF" stroke="#E5E5EA"/>
+  <text x="38" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#B25000">Card.tsx:8:5 — A11Y_CLICKABLE_NON_SEMANTIC_DIV (&lt;div onClick={...}&gt;)</text>
+  <text x="38" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#B25000">Hero.tsx:4:5 — A11Y_IMG_MISSING_ALT (&lt;img src='...'/&gt;)</text>
+  <text x="38" y="259" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#D70015">app.css:12:3 — A11Y_OUTLINE_NONE_REMOVES_FOCUS (outline: none)</text>
+  <text x="38" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#248A3D">CSS READY — :focus-visible 2px #0071E3 ring · sr-only skip-to-content link</text>
+</svg>
